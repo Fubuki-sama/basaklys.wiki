@@ -13,4 +13,3 @@ x64 releases (x86-64) are the original compile releases straight from source cod
 #### Warning
 Despite being 64-bit, ARM64 releases are **NOT** x86-64 so they can't run x64 Windows releases.
 #### Windows XP
-Windows XP has two different 64-bit releases. The one 
